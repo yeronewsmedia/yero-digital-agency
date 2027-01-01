@@ -1,5 +1,3 @@
-
 User-agent: *
 Allow: /
-
 Sitemap: https://yeronewsmedia.github.io/yero-digital-agency/sitemap.xml

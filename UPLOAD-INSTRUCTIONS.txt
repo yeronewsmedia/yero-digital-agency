@@ -1,0 +1,32 @@
+YERO DIGITAL AGENCY — ADSENSE PREPARATION PACKAGE
+
+IMPORTANT: This package does NOT contain or replace your current homepage. Keep your existing root index.html exactly as it is.
+
+Upload these support files and folders to the ROOT of your existing GitHub repository (not inside /app/):
+- support.css
+- about.html
+- contact.html
+- privacy-policy.html
+- cookie-policy.html
+- terms.html
+- disclaimer.html
+- robots.txt
+- sitemap.xml
+- knowledge/ (folder and all five articles plus its index page)
+
+After uploading, add links to About, Contact, Privacy Policy, Cookie Policy, Terms, Disclaimer and Digital Knowledge in the navigation or footer of your existing homepage. Do not replace that homepage with a file from an old backup.
+
+Test these pages after GitHub Pages publishes them:
+https://yeronewsmedia.github.io/yero-digital-agency/about.html
+https://yeronewsmedia.github.io/yero-digital-agency/contact.html
+https://yeronewsmedia.github.io/yero-digital-agency/privacy-policy.html
+https://yeronewsmedia.github.io/yero-digital-agency/cookie-policy.html
+https://yeronewsmedia.github.io/yero-digital-agency/terms.html
+https://yeronewsmedia.github.io/yero-digital-agency/disclaimer.html
+https://yeronewsmedia.github.io/yero-digital-agency/knowledge/
+
+Then submit https://yeronewsmedia.github.io/yero-digital-agency/sitemap.xml in Google Search Console.
+
+Before applying to AdSense, review every page and make sure the policies accurately describe the data, cookies and services actually used. Add a compliant cookie-consent mechanism where required; a cookie-policy page is not a consent banner. Publish more genuinely useful original content over time. Do not use fake reviews, invented client work, copied articles, bought fake traffic or self-clicks.
+
+These policy templates are a starting point, not legal advice. Approval and earnings are not guaranteed. A github.io subdomain may affect verification or monetisation; confirm current requirements in your AdSense account before relying on approval.
